@@ -16,7 +16,10 @@ fails and that semantic (neural) alignment is needed.
 
 from __future__ import annotations
 
+import io
 import json
+import zipfile
+from datetime import datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -436,7 +439,22 @@ def write_docx(path: Path, preamble: list[str], clauses: list[tuple[str, str]], 
     for line in signature:
         document.add_paragraph(line)
     document.sections[0].footer.paragraphs[0].text = config.SYNTHETIC_BANNER
-    document.save(str(path))
+    fixed_time = datetime(2026, 1, 1)
+    document.core_properties.created = fixed_time
+    document.core_properties.modified = fixed_time
+    document.core_properties.author = "Synthetic data generator"
+    buffer = io.BytesIO()
+    document.save(buffer)
+    _write_reproducible_zip(buffer.getvalue(), path)
+
+
+def _write_reproducible_zip(data: bytes, path: Path) -> None:
+    """Re-pack a .docx (a zip file) with fixed timestamps so regenerating gives identical bytes."""
+    with zipfile.ZipFile(io.BytesIO(data)) as source, zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as target:
+        for item in source.infolist():
+            info = zipfile.ZipInfo(item.filename, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            target.writestr(info, source.read(item.filename))
 
 
 def generate_all(output_dir: Path = config.SAMPLE_DATA_DIR) -> list[Path]:
