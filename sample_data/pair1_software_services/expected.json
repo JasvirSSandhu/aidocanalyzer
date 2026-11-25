@@ -1,0 +1,57 @@
+{
+  "pair": "pair1_software_services",
+  "title": "Software Services Agreement",
+  "changed": [
+    {
+      "a": "Fees and Payment",
+      "b": "Fees and Payment",
+      "min_severity": "Medium",
+      "note": "Payment period 30 days -> 60 days"
+    },
+    {
+      "a": "Limitation of Liability",
+      "b": "Limitation of Liability",
+      "min_severity": "High",
+      "note": "Mutual 12-month-fees cap with carve-outs -> Vendor-only INR 5,00,000 cap for all claims"
+    }
+  ],
+  "missing": [
+    {
+      "title": "Confidentiality",
+      "min_severity": "High"
+    }
+  ],
+  "added": [
+    {
+      "title": "Vendor's Right to Suspend and Terminate",
+      "min_severity": "High"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "doc": "B",
+      "rule": "R1",
+      "clauses": [
+        "Fees and Payment",
+        "Late Payment"
+      ],
+      "values": [
+        "60 days",
+        "30 days"
+      ],
+      "min_severity": "Medium"
+    }
+  ],
+  "unchanged": [
+    "Preamble",
+    "Definitions",
+    "Scope of Services",
+    "Late Payment",
+    "Term and Renewal",
+    "Intellectual Property",
+    "Warranties",
+    "Termination",
+    "Data Protection",
+    "Governing Law and Jurisdiction"
+  ]
+}

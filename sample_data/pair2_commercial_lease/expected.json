@@ -1,0 +1,61 @@
+{
+  "pair": "pair2_commercial_lease",
+  "title": "Commercial Lease Agreement",
+  "changed": [
+    {
+      "a": "Rent",
+      "b": "Rent",
+      "min_severity": "Medium",
+      "note": "INR 1,50,000 -> INR 1,75,000 per month"
+    },
+    {
+      "a": "Maintenance and Repairs",
+      "b": "Maintenance and Repairs",
+      "min_severity": "High",
+      "note": "Structural repairs shift from Lessor to Lessee"
+    },
+    {
+      "a": "Governing Law and Jurisdiction",
+      "b": "Governing Law and Jurisdiction",
+      "min_severity": "Medium",
+      "note": "Courts at Bengaluru -> courts at Mumbai"
+    }
+  ],
+  "missing": [
+    {
+      "title": "Renewal Option",
+      "min_severity": "High"
+    }
+  ],
+  "added": [
+    {
+      "title": "Lessor's Right to Terminate for Redevelopment",
+      "min_severity": "High"
+    }
+  ],
+  "inconsistencies": [
+    {
+      "doc": "B",
+      "rule": "R2",
+      "clauses": [
+        "Rent",
+        "Security Deposit"
+      ],
+      "values": [
+        "6 x INR 1,75,000 = INR 10,50,000",
+        "INR 9,00,000"
+      ],
+      "min_severity": "Medium"
+    }
+  ],
+  "unchanged": [
+    "Preamble",
+    "Parties and Premises",
+    "Term and Lock-in",
+    "Rent Escalation",
+    "Security Deposit",
+    "Use of Premises",
+    "Subletting and Assignment",
+    "Termination"
+  ]
+}

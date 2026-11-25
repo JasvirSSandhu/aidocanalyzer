@@ -1,0 +1,53 @@
+SYNTHETIC SAMPLE CONTRACT — FOR ACADEMIC DEMONSTRATION ONLY
+
+SOFTWARE SERVICES AGREEMENT
+
+This Software Services Agreement (the "Agreement") is entered into on 1 April 2026 (the "Effective Date") by and between:
+
+Acme Analytics Pvt. Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 4th Floor, Prestige Tech Park, Outer Ring Road, Bengaluru 560103 (the "Client"); and
+
+NimbusSoft Technologies Pvt. Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 12th Floor, Cyber Towers, HITEC City, Hyderabad 500081 (the "Vendor").
+
+The Client and the Vendor are each referred to as a "Party" and together as the "Parties".
+
+1. DEFINITIONS
+In this Agreement, unless the context otherwise requires, "Services" means the data analytics platform development, maintenance and support services to be provided by the Vendor under this Agreement. "Deliverables" means all software, reports, documentation and other materials provided by the Vendor to the Client under this Agreement. "Confidential Information" means all non-public business, technical and financial information disclosed by one party to the other. Headings are for convenience only and shall not affect the interpretation of this Agreement.
+
+2. SCOPE OF SERVICES
+The Vendor shall design, develop, host and maintain a cloud-based data analytics platform for the Client in accordance with the specifications set out in the Statement of Work agreed between the parties. The Vendor shall provide second-level technical support on all business days between 9:00 a.m. and 6:00 p.m. IST. Any change to the scope of the Services shall be agreed in writing through a change request signed by authorised representatives of both parties.
+
+3. FEES AND PAYMENT
+In consideration of the Services, the Client shall pay the Vendor a monthly fee of INR 4,00,000 (Indian Rupees Four Lakh only), exclusive of applicable Goods and Services Tax. The Vendor shall raise an invoice at the end of each calendar month for the Services rendered during that month. The Client shall pay each invoice within thirty (30) days of receipt of the invoice. All payments shall be made by electronic bank transfer to the account designated by the Vendor in writing.
+
+4. LATE PAYMENT
+Any undisputed amount not paid within thirty (30) days of receipt of the invoice shall accrue interest at 1.5% per month from the due date until the date of actual payment. The Client shall notify the Vendor in writing of any disputed amount, stating the reasons for the dispute in reasonable detail. The parties shall resolve any such dispute in good faith.
+
+5. TERM AND RENEWAL
+This Agreement shall commence on the Effective Date and shall remain in force for an initial term of twelve (12) months. Thereafter, this Agreement may be renewed for further periods only by mutual written agreement of the parties. Neither party shall be under any obligation to agree to a renewal.
+
+6. CONFIDENTIALITY
+Each party shall keep confidential all Confidential Information received from the other party and shall not disclose it to any third party without the prior written consent of the disclosing party. Each party shall use the Confidential Information solely for the purposes of this Agreement and shall restrict access to those employees who need to know it. The obligations in this clause shall survive for a period of three (3) years after the expiry or termination of this Agreement.
+
+7. INTELLECTUAL PROPERTY
+All intellectual property rights in the Deliverables created specifically for the Client shall vest in the Client upon full payment of the applicable fees. The Vendor shall retain ownership of its pre-existing tools, libraries and know-how, and grants the Client a non-exclusive, royalty-free licence to use them as part of the Deliverables. Neither party shall use the other party's trademarks without prior written consent.
+
+8. WARRANTIES
+The Vendor warrants that the Services shall be performed with reasonable skill and care in accordance with good industry practice. The Vendor further warrants that the Deliverables shall not, to the best of its knowledge, infringe the intellectual property rights of any third party. Except as expressly stated in this Agreement, all other warranties, whether express or implied, are excluded.
+
+9. LIMITATION OF LIABILITY
+The aggregate liability of either party under or in connection with this Agreement shall not exceed the total fees paid by the Client to the Vendor in the twelve (12) months preceding the event giving rise to the claim. Neither party shall be liable for any indirect, consequential or special loss, including loss of profit or loss of data. The limitation in this clause shall not apply to liability arising from a breach of confidentiality, a breach of data protection obligations or gross negligence.
+
+10. TERMINATION
+Either party may terminate this Agreement for convenience by giving the other party sixty (60) days' written notice. Upon termination, the Client shall pay the Vendor for all Services performed up to the effective date of termination. The Vendor shall return or destroy all Client data in its possession within the notice period.
+
+11. DATA PROTECTION
+The Vendor shall process any personal data received from the Client only on the documented instructions of the Client and in compliance with the Digital Personal Data Protection Act, 2023. The Vendor shall implement appropriate technical and organisational security measures to protect such personal data. The Vendor shall notify the Client of any personal data breach without undue delay and in any event within seventy-two (72) hours of becoming aware of it.
+
+12. GOVERNING LAW AND JURISDICTION
+This Agreement shall be governed by and construed in accordance with the laws of India. Subject to the foregoing, the courts at Bengaluru, Karnataka shall have exclusive jurisdiction over all disputes arising out of or in connection with this Agreement.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the Effective Date.
+
+For Acme Analytics Pvt. Ltd.: ____________________ (Authorised Signatory)
+
+For NimbusSoft Technologies Pvt. Ltd.: ____________________ (Authorised Signatory)
