@@ -250,7 +250,7 @@ def build_pdf(state: dict[str, Any]) -> bytes:
                      para(clause_label(f, "a"), small), para(clause_label(f, "b"), small),
                      Paragraph(f'<font color="white"><b>{f["severity"]}</b></font>', small), para(f["summary"], small)])
         style.append(("BACKGROUND", (4, index), (4, index), sev_colors.get(f["severity"], colors.grey)))
-    breakdown = Table(rows, colWidths=[1.1 * cm, 2 * cm, 3.2 * cm, 3.2 * cm, 1.6 * cm, 5.5 * cm], repeatRows=1)
+    breakdown = Table(rows, colWidths=[1.1 * cm, 2.4 * cm, 3.1 * cm, 3.1 * cm, 1.6 * cm, 5.3 * cm], repeatRows=1)
     breakdown.setStyle(TableStyle(style))
     story.append(breakdown)
 

@@ -411,7 +411,8 @@ def write_pdf(path: Path, preamble: list[str], clauses: list[tuple[str, str]], s
 
     doc = SimpleDocTemplate(str(path), pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                             topMargin=2 * cm, bottomMargin=2.2 * cm,
-                            title=preamble[0].title(), author="Synthetic data generator")
+                            title=preamble[0].title(), author="Synthetic data generator",
+                            invariant=1)  # reproducible bytes (no timestamps / random IDs)
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
 

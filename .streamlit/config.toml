@@ -1,0 +1,10 @@
+[client]
+# Show friendly messages instead of Python tracebacks in the browser.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1F3A5F"
