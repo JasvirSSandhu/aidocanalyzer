@@ -56,7 +56,11 @@ RRF_K: int = 60                # Reciprocal Rank Fusion constant (standard value
 W_DENSE: float = 0.50          # weight of bi-encoder cosine similarity
 W_CE: float = 0.35             # weight of cross-encoder score (sigmoid of the logit)
 W_TITLE: float = 0.15          # weight of cosine similarity between clause titles
-MATCH_THRESHOLD: float = 0.60  # combined score needed to call two clauses "the same clause"
+# Combined score needed to call two clauses "the same clause". Tuned on the samples:
+# worst TRUE changed pair = 0.949, best WRONG pair left after one-to-one matching = 0.811
+# (Renewal Option vs Redevelopment: the ms-marco cross-encoder saturates near 1.0 for any two
+# lease clauses). 0.88 sits halfway, giving a ~0.07 safety margin on both sides.
+MATCH_THRESHOLD: float = 0.88
 
 # --------------------------------------------------------------------------------------
 # LLM settings (provider/model are read from .env; these are defaults)
